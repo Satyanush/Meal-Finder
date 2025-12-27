@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>meal-details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-left">
+                <i class="fa-solid fa-utensils"></i>
+                <a href="index.html" class="logo">MEAL FINDER</a>
+            </div>
+            <div class="nav-right">
+                <div id="menu-btn">
+                    <span>&#9776;</span>
+                </div>
+                <nav id="side-menu">
+                    <div id="close-btn">&times;</div>
+                    <ul>
+                        <li><a href="category.html?category=Beef">Beef</a></li>
+                        <li><a href="category.html?category=Chicken">Chicken</a></li>
+                        <li><a href="category.html?category=Dessert">Dessert</a></li>
+                        <li><a href="category.html?category=Lamb">Lamb</a></li>
+                        <li><a href="category.html?category=Miscellaneous">Miscellaneous</a></li>
+                        <li><a href="category.html?category=Pasta">Pasta</a></li>
+                        <li><a href="category.html?category=Pork">Pork</a></li>
+                        <li><a href="category.html?category=Seafood">Seafood</a></li>
+                        <li><a href="category.html?category=Side">Side</a></li>
+                        <li><a href="category.html?category=Starter">Starter</a></li>
+                        <li><a href="category.html?category=Vegan">Vegan</a></li>
+                        <li><a href="category.html?category=Vegetarian">Vegetarian</a></li>
+                        <li><a href="category.html?category=Breakfast">Breakfast</a></li>
+                        <li><a href="category.html?category=Goat">Goat</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+
+
+    <div class="banner">
+        <div>
+            <input type="text" placeholder="Search recipes here..." class="ban-input" id="meal-search">
+            <i class="fa-solid fa-magnifying-glass" onclick="searchMeal()"></i> 
+            <h2 class="ban-text">What are your favorite cuisines?</h2>
+            <p class="ban-text">PERSONALIZE YOUR EXPERIENCE</p>
+        </div>
+    </div>
+
+    <div id="search-results" class="search-results"></div>
+
+
+
+
+    <!---------------------- meal bar ----------------------------------->
+    <div class="bar">
+        <div>
+            <i class="fa-solid fa-house"></i>
+            <i class="fa-solid fa-angles-right"></i>
+             <!-- Meal Name placeholder -->
+        <span class="meal-bar-name"></span>
+        </div>
+    </div>
+
+
+    <!-------------------- meals details ----------------------------------->
+    <div class="meal-container">
+        <h4 class="meal-head"><span class="underline">MEAL</span> DETAILS</h4>
+        <div class="meal-details">
+            <div class="meal-image">
+                <!-- Meal image will be injected here -->
+            </div>
+            <div class="meal-description">
+                <h2 class="meal-name"></h2>
+                <div class="meal-info">
+                    <p><b>CATEGORY: </b><span class="meal-category"></span></p>
+                    <p><b>Source: </b><a class="meal-source" target="_blank"></a></p>
+                </div>
+                <div class="meal-tags">
+                    <p><b>Tags: </b><span class="tags-list"></span></p>
+                </div>
+                <div class="ingredients-section">
+                    <h5>Ingredients:</h5>
+                    <div class="div-ingredients"></div>
+                </div>
+            </div>
+        </div>
+        <div class="measure-section">
+            <h3>Measure:</h3>
+            <div class="measure"></div>
+        </div>
+        <div class="instructions-section">
+            <h5>Instructions:</h5>
+            <div class="instructions"></div>
+        </div>
+    </div>
+    
+
+
+
+    <div class="categories"></div>
+        <h4 class="categ-head"><span class="underline">CATE</span>GORIES</h4>
+        <div class="categ-items">
+            <div>
+                <!-- <span class=".one">Beef</span> -->
+                <a href="category.html?category=Beef"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Chicken"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Dessert"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Lamb"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Miscellaneous"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Pasta"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Pork"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Seafood"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Side"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Starter"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Vegan"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Vegetarian"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Breakfast"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+            <div>
+                <a href="category.html?category=Goat"><img class="categ-img" src="" alt="Beef"></a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
